@@ -1,0 +1,247 @@
+/* ===== BASE ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  padding-top: 4rem;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #f1f5e9;
+  background-color: #184118;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5em;
+  font-family: "Trochut", Georgia, serif;
+}
+
+a {
+  color: #e1f0c8;
+}
+
+/* ===== MENU FIXO ===== */
+.topo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  min-height: 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 5vw;
+  background-color: rgba(20, 40, 25, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.marca {
+  color: #d8edb7;
+  font-family: "Trochut", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.topo ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.topo nav a {
+  color: #f1f5e9;
+  text-decoration: none;
+}
+
+.topo nav a:hover,
+.topo nav a:focus-visible {
+  color: #c3e28a;
+  text-decoration: underline;
+}
+
+/* ===== CABEÇALHO DAS PÁGINAS ===== */
+.secao {
+  padding: 4rem 10vw;
+}
+
+.pagina-topo {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image:
+    linear-gradient(rgba(13, 42, 18, 0.45), rgba(13, 42, 18, 0.82)),
+    url("../img/capa.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.pagina-topo h1 {
+  max-width: 900px;
+  font-size: clamp(3rem, 8vw, 6rem);
+  line-height: 1.05;
+}
+
+.subtitulo {
+  max-width: 42rem;
+  margin: 0;
+  color: #e0edcd;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+}
+
+/* ===== GALERIA ===== */
+.obras {
+  background-color: #203f25;
+}
+
+.obras > h2 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.obra {
+  padding: 1rem;
+  background-color: #315d36;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+}
+
+.obra img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+.obra h3 {
+  margin: 0.3rem 0;
+  font-size: 1.5rem;
+}
+
+.obra p {
+  margin: 0;
+  color: #e3eadf;
+}
+
+/* ===== ÍCONES ===== */
+.icone {
+  vertical-align: middle;
+  margin-right: 0.4rem;
+  font-size: 1.3em;
+}
+
+/* ===== CONTATO E TABELA ===== */
+.lista-contato {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-contato li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.lista-contato a {
+  color: #e1f0c8;
+}
+
+.tabela-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #315d36;
+}
+
+th,
+td {
+  padding: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  text-align: left;
+}
+
+th {
+  color: #e1f0c8;
+  background: #142819;
+}
+
+tbody tr:nth-child(even) {
+  background: #284c2d;
+}
+
+.nota {
+  font-size: 0.9rem;
+  color: #e3eadf;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 10vw;
+  background-color: #142819;
+  color: #e3eadf;
+  font-size: 0.9rem;
+}
+
+.rodape p {
+  margin: 0;
+}
+
+/* ===== ADAPTAÇÃO PARA CELULAR ===== */
+@media (max-width: 700px) {
+  .topo {
+    padding: 0.6rem 5vw;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  body {
+    padding-top: 6.5rem;
+  }
+
+  .topo ul {
+    gap: 1rem;
+  }
+
+  .secao {
+    padding: 3rem 7vw;
+  }
+
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .rodape {
+    flex-direction: column;
+    padding: 1.5rem 7vw;
+  }
+}
